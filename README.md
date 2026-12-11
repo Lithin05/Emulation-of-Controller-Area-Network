@@ -108,7 +108,4 @@ This project provides a practical demonstration of CAN bus communication using A
 
 The setup serves as a learning platform for understanding the fundamentals of CAN-based embedded communication systems.
 
-## Author
-
-**CAN Bus Emulation Project**
 
